@@ -1,0 +1,32 @@
+.hello{
+  padding: 22px 37px 22px 37px;
+  display: inline-block;
+  content: none;
+  background-color:rgba(135, 24, 168, 0.667);
+  height: auto;
+  width: 100%;
+}
+ul.menu{
+  list-style-type: none;
+    font-size: 25px;
+
+ 
+}
+ul.menu li{
+float: inline-end; 
+   padding: 22px 37px 22px 37px;
+    color: white;
+    background-color: rgb(210, 168, 223, 0.667);
+   width:155;
+  image-rendering: auto;
+}
+
+  
+ 
+  
+   
+   
+
+    
+
+

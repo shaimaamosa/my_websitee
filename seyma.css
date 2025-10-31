@@ -1,0 +1,31 @@
+ul {
+    color: rgb(2, 2, 2);
+background-color: rgb(140, 173, 216);
+    padding: 22px 37px 22px 37px;
+    list-style-type: none;
+    margin: auto; 
+    padding: 32px 16px 32px 16px;  
+    height: 100%;
+    width: 100%;
+    display: flex;
+
+    
+    
+   
+}
+ul .li{
+
+    float: left;
+    display: flex;
+    flex:none;
+
+}
+h1{
+background-color: rgb(100, 223,222);
+text-align: center;
+color: black;
+}
+div{
+    background-color: rgb(89, 169, 175);
+    text-align: center;
+}
